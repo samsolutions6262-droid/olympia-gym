@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-gold: #FFB700;
+  --color-brand-black: #000000;
+  --color-accent-red: #FF4500;
+  --color-secondary-gray: #2a2a2a;
+  --color-white: #FFFFFF;
+  --color-success: #00C851;
+  
+  --color-background: var(--color-brand-black);
+  --color-foreground: var(--color-white);
+  
+  --font-sans: var(--font-roboto);
+  --font-heading: var(--font-oswald);
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans), sans-serif;
+  overflow-x: hidden;
+}
+
+/* Base custom classes to match brand guidelines */
+.heading-font {
+  font-family: var(--font-heading), sans-serif;
+}
